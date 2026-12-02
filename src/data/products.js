@@ -1,0 +1,73 @@
+// Katalog sementara menggunakan 6 foto produk yang tersedia saat ini.
+// Foto yang diterima adalah sepatu kulit; produk dompet/tas dapat ditambahkan setelah fotonya tersedia.
+// Isi nama, harga, deskripsi, dan ukuran sesuai data produk sebenarnya sebelum dipublikasikan.
+export const categories = ['Semua', 'Sepatu Kulit'];
+
+export const products = [
+  {
+    id: 'saf-01',
+    name: 'Sepatu Kulit — Model 01',
+    category: 'Sepatu Kulit',
+    price: 'Tanyakan harga',
+    description: 'Lihat lebih dekat Model 01 dari koleksi sepatu kulit SAF Leather. Hubungi kami untuk informasi ukuran, harga, dan ketersediaan.',
+    image: '/images/products/01.jpeg',
+    badge: 'Koleksi SAF',
+    visual: 'custom',
+    color: 'sand',
+  },
+  {
+    id: 'saf-02',
+    name: 'Sepatu Kulit — Model 02',
+    category: 'Sepatu Kulit',
+    price: 'Tanyakan harga',
+    description: 'Model 02 dari koleksi SAF Leather. Hubungi kami untuk mengetahui detail produk, pilihan ukuran, dan ketersediaannya.',
+    image: '/images/products/02.jpeg',
+    badge: '',
+    visual: 'custom',
+    color: 'clay',
+  },
+  {
+    id: 'saf-03',
+    name: 'Sepatu Kulit — Model 03',
+    category: 'Sepatu Kulit',
+    price: 'Tanyakan harga',
+    description: 'Model 03 dari koleksi SAF Leather. Hubungi kami untuk mengetahui detail produk, pilihan ukuran, dan ketersediaannya.',
+    image: '/images/products/03.jpeg',
+    badge: '',
+    visual: 'custom',
+    color: 'olive',
+  },
+  {
+    id: 'saf-04',
+    name: 'Sepatu Kulit — Model 04',
+    category: 'Sepatu Kulit',
+    price: 'Tanyakan harga',
+    description: 'Model 04 dari koleksi SAF Leather. Hubungi kami untuk mengetahui detail produk, pilihan ukuran, dan ketersediaannya.',
+    image: '/images/products/04.jpeg',
+    badge: '',
+    visual: 'custom',
+    color: 'rose',
+  },
+  {
+    id: 'saf-05',
+    name: 'Sepatu Kulit — Model 05',
+    category: 'Sepatu Kulit',
+    price: 'Tanyakan harga',
+    description: 'Model 05 dari koleksi SAF Leather. Hubungi kami untuk mengetahui detail produk, pilihan ukuran, dan ketersediaannya.',
+    image: '/images/products/05.jpeg',
+    badge: '',
+    visual: 'custom',
+    color: 'sand',
+  },
+  {
+    id: 'saf-06',
+    name: 'Sepatu Kulit — Model 06',
+    category: 'Sepatu Kulit',
+    price: 'Tanyakan harga',
+    description: 'Model 06 dari koleksi SAF Leather. Hubungi kami untuk mengetahui detail produk, pilihan ukuran, dan ketersediaannya.',
+    image: '/images/products/06.jpeg',
+    badge: '',
+    visual: 'custom',
+    color: 'clay',
+  },
+];
